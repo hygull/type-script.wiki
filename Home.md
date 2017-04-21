@@ -197,7 +197,7 @@ TypeScript finds the first usgae of variable within the code, determines the typ
 which it has been initially set and then assume the same type for this variable in the 
 rest of our code
 
-### Loops in TypeScript
+### 4 loops and forEach() method(to iterate over arrays) in TypeScript
 1)  for loop
 ```javascript
 /*
@@ -221,32 +221,7 @@ Sum of all elements of  [ 12, 34, 56, 67, 89, 98.07, 67.67 ]  is  423.74
 */
 ```
 
-2)  forEach loop
-```javascript
-/*
-    {
-        "created_at" : "20 April 2017",
-        "aim_of_script" : "Using forEach loop in TypeScript",
-        "coded_by" : "Rishikesh Agrawani",
-    }
-*/
-var arr:number[] = [1,2,3,4,5]
-
-arr.forEach(
-    function(item){
-        console.log(item)
-    }
-)
-/*
-1
-2
-3
-4
-5
-*/
-```
-
-3) for/in loop
+2) for/in loop
 ```javascript
 /*
     {
@@ -273,7 +248,7 @@ for(index in arr){
 */
 ```
 
-4) while loop
+3) while loop
 ```javascript
 /*
     {
@@ -302,7 +277,7 @@ while( i < arr.length )
 ```
 
 
-5) do-while loop
+4) do-while loop
 ```javascript
 /*
     {
@@ -321,6 +296,32 @@ do
     i += 1
 }while( i < arr.length )   //Semicolon is optional at end
 ```
+
+5)  forEach() method 
+```javascript
+/*
+    {
+        "created_at" : "20 April 2017",
+        "aim_of_script" : "Using forEach loop in TypeScript",
+        "coded_by" : "Rishikesh Agrawani",
+    }
+*/
+var arr:number[] = [1,2,3,4,5]
+
+arr.forEach(
+    function(item){
+        console.log(item)
+    }
+)
+/*
+1
+2
+3
+4
+5
+*/
+```
+
 
 ### Array in  TypeScript
 ```javascript
@@ -398,6 +399,43 @@ I like the following programming languages
 5) Python
 6) PHP
 7) JavaScript
+*/
+```
+
+##### Creating array using Array() constructor( 2nd way )
+```javascript
+var arr:number[] = new Array(7);
+
+for (var i=0; i<arr.length; i++){
+    arr[i] = i+1
+    console.log(arr[i])
+}
+
+console.log(arr)
+
+/*
+1
+2
+3
+4
+5
+6
+7
+[ 1, 2, 3, 4, 5, 6, 7 ]
+*/
+```
+##### Array destructing
+It refers to breaking up the structure of an entity. TypeScript supports destructing
+when used in the context of an array.
+```javascript
+var arr:number[] = [ 12, 45, 67, 98, 34, 65 ]
+
+var [ a, b, c, d, e, f ] = arr  //Array Destruction
+
+console.log(a, b, c, d, e, f)
+
+/*
+12 45 67 98 34 65
 */
 ```
 
