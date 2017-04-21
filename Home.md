@@ -1,5 +1,5 @@
 # TypeScript
----
+
 A typed superset of JavaScript
 It is an open source technology
 Source files will have extension as.ts
@@ -321,7 +321,86 @@ do
     i += 1
 }while( i < arr.length )   //Semicolon is optional at end
 ```
- 
+
+### Array in  TypeScript
+```javascript
+//Declaration example
+var arr:number[];
+
+//Declaration & initialization example
+var arr2:number[] = [ 1, 5, 7, -3, 0, 34 ]
+
+var arr3:number[];  //Declaration
+arr3 = [ 5, 8, 11 ]    //Initialization
+```
+
+##### Features (Like C/C++)
+1)  Arrays are static.
+2)  Elements are stored in a sequential/contiguous memory blocks.
+3)  Array elements can be updated but can not be deleted.
+4)  Elements are accessed using subscript/index.
+
+```javascript
+/*
+    {
+        "created_at" : "21 April 2017",
+        "aim_of_script" : "Using array in TypeScript",
+        "coded_by" : "Rishikesh Agrawani",
+    }
+*/
+
+//Creating array in TypeScript
+var arr : number[] = [ 1, 67, 2, 54, 3, 89, 71, -56, 0, -1 ]
+
+//Iterating over an array arr
+for(var i=0; i<arr.length; i++){
+    console.log(arr[i])
+}
+
+//Creating another array of strings
+var cities:string[];
+cities = [ "Raipur", "Dhamtari", "Bangalore", "Jagdalpur" ];
+console.log( cities );
+
+
+/*
+1
+67
+2
+54
+3
+89
+71
+-56
+0
+-1
+[ 'Raipur', 'Dhamtari', 'Bangalore', 'Jagdalpur' ]
+*/
+```
+
+##### Creating array using Array() constructor
+```javascript
+//Creating an array of strings using Array constructor
+var languages = new Array("C", "C++", "Core Java", "Go", "Python", "PHP", "JavaScript");
+
+console.log("I like the following programming languages")
+
+for(var i=0; i<languages.length; i++){
+    console.log((i+1)+")",languages[i])
+} 
+
+/*
+I like the following programming languages
+1) C
+2) C++
+3) Core Java
+4) Go
+5) Python
+6) PHP
+7) JavaScript
+*/
+```
+
 <hr>
 <h1><img src='https://cdn2.iconfinder.com/data/icons/illustricon-tech-viii/512/task_refresh-32.png'>Todo List</h1>
 <ol type="1">
