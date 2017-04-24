@@ -47,3 +47,37 @@ do
     i += 1
 }while(i<=10);
 ```
+
+#### Printing array elements using for loop
+```
+var arr:number[] = [34, 67, 89, -56, 98.45, 0, 65]
+for(var i=0; i<arr.length; i++){
+	console.log(arr[i])
+}
+/*
+34
+67
+89
+-56
+98.45
+0
+65
+*/
+```
+
+#### Printing array elements using for/in loop
+```typescript
+var arr:number[] = [34, 67, 89, -56, 98.45, 0, 65]
+for(var index in arr){
+	console.log(arr[index])
+}
+/*
+34
+67
+89
+-56
+98.45
+0
+65
+*/
+```
