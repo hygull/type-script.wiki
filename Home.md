@@ -709,9 +709,206 @@ Factorial of 5 is  120
 Factorial of 8 is  40320
 */
 ```
+
+##### Function constructor
+Functions can also be defined using the built-in constructor named Function.
+
+```javascript
+/*
+    {
+        "created_at" : "24 April 2017",
+        "aim_of_script" : "Using Function constructor in TypeScript",
+        "coded_by" : "Rishikesh Agrawani",
+    }
+*/
+
+//Example1
+var difference = new Function("a", "b","return a-b") //"a:number" or "b:number" won't work
+
+console.log( difference(12,5) );    
+console.log( difference(67,98) );
+console.log() //newline
+
+//Example2 (my thought based)
+var printNumbers = new Function("n","for(var i=0;i<=n;i++){console.log(i)}")
+printNumbers(5)
+console.log() //newline
+
+//Example3 (my thought based, I searched on internet but failed to get any info related to the use of var args,
+//          finally I combined statements inside double quotes, removed type declarations,
+//          like => var i:number, and succeeded.
+var sum = new Function("...arr", "var s=0; for(var i=0; i< arr.length; i++){ s+= arr[i]}; return s") 
+
+console.log("Sum of 1, 5, 7, 34, 56, 67 & 98 is ",sum(1, 5, 7, 34, 56, 67, 98) )
+
+/*
+7
+-31
+
+0
+1
+2
+3
+4
+5
+
+Sum of 1, 5, 7, 34, 56, 67 & 98 is  268
+*/
+```
+
+##### Recursion
+It is the process of defining something in terms of itself.
+In recursion a function calls itself from within its body.
+It is very important concept in programming as it is very useful in searching, traversing
+in Trees, Graphs etc. There are many other applications too.
+
+###### Iterative implementation
+```javascript
+/*
+    {
+        "created_at" : "24 April 2017",
+        "aim_of_script" : "Reversing digits of any +ve integer in TypeScript(using Iteration)",
+        "coded_by" : "Rishikesh Agrawani",
+    }
+*/
+
+function reverseDigits(n:number){
+    var reversedNumber = 0;
+
+    for(  ; n!=0 ; n=Math.floor((n/10)) )  // n/10 returns float if numerator is not a factor of denominator
+    {
+        var remainder = n%10
+        reversedNumber = (reversedNumber*10) + remainder
+    }
+    return reversedNumber
+}
+
+console.log("1234 reversed form is ", reverseDigits(1234))
+console.log("64534 reversed form is ", reverseDigits(64534))
+console.log("1912387 reversed form is ", reverseDigits(1912387))
+console.log("1984645234 reversed form is ", reverseDigits(1984645234))
+
+/*
+1234 reversed form is  4321
+64534 reversed form is  43546
+1912387 reversed form is  7832191
+1984645234 reversed form is  4325464891
+*/
+```
+
+###### Recursive implementation
+```javascript
+/*
+    {
+        "created_at" : "24 April 2017",
+        "aim_of_script" : "Reversing digits of any +ve integer in TypeScript(using Recursion)",
+        "coded_by" : "Rishikesh Agrawani",
+        "special" : "My own approach to reverse the digits"
+    }
+*/
+
+function reverseDigits(n:number){
+
+    if( Math.floor(n/10)==0)
+    {
+        return Math.floor(n) + ""   //Concatenation
+    }
+
+    // "" string is required, placing "" at end will generate improper result
+    return  parseInt((n%10) + "" + reverseDigits(Math.floor(n/10)) )    //Recursive call 
+}
+
+var revNum = reverseDigits(1234)
+
+console.log("1234 reversed form is ", revNum)
+console.log("Type of ",revNum," is ", typeof revNum)
+
+console.log("64534 reversed form is ", reverseDigits(64534))
+console.log("1912387 reversed form is ", reverseDigits(1912387))
+console.log("1984645234 reversed form is ", reverseDigits(1984645234))
+
+/*
+1234 reversed form is  4321
+Type of  4321  is  number
+64534 reversed form is  43546
+1912387 reversed form is  7832191
+1984645234 reversed form is  4325464891
+*/
+```
+
+##### Iteration (Another example)
+```javascript
+/*
+    {
+        "created_at" : "24 April 2017",
+        "aim_of_script" : "Adding digits of any +ve integer in TypeScript (using Iteration)",
+        "coded_by" : "Rishikesh Agrawani",
+    }
+*/
+
+function getSumOfDigits(n:number){
+    var s = 0
+
+    for( ; n!=0; n=Math.floor(n/10)){
+        s += n%10
+    }
+    return s
+}
+
+console.log( "Sum of digits in integer 129324 is ", getSumOfDigits(129324))
+
+console.log("Sum of digits in integer 23476982 is ", getSumOfDigits(23476982))
+
+/*
+Sum of digits in integer 129324 is  21
+Sum of digits in integer 23476982 is  41
+*/
+```
+
+##### Recursion (Another example)
+```javascript
+/*
+    {
+        "created_at" : "24 April 2017",
+        "aim_of_script" : "Adding digits of any +ve integer in TypeScript (using Recursion)",
+        "coded_by" : "Rishikesh Agrawani",
+    }
+*/
+
+function getDigitsSum(n:number){
+
+    if(Math.floor(n/10)==0){
+        return Math.floor(n)
+    }
+
+    return  (n%10) + getDigitsSum(Math.floor(n/10))
+}
+
+console.log( "Sum of digits in 348753 is ",getDigitsSum(348753))
+
+console.log("Sum of digits in 645764523 is ",getDigitsSum(645434319))
+
+/*
+Sum of digits in 348753 is  30
+Sum of digits in 645764523 is  39
+*/
+```
+
 <hr>
+<h1 style='color:green'>Notes</h1>
+<ol type="1">
+    <li>
+        Function decalration & function expression are not synonymous.Unlike a function
+    expression, function declaration is bound by the function name.
+    The fundamental difference between the two is that, function declarations are parsed 
+    before their execution. On the other hand, function expressions are parsed only when the script encounters it during execution. 
+    </li>
+
+</ol>
+
 <h1><img src='https://cdn2.iconfinder.com/data/icons/illustricon-tech-viii/512/task_refresh-32.png'>Todo List</h1>
 <ol type="1">
-<li style='color:green'>Call by reference & call by value</li>
-<li style='color:green'>var & let keywords</li>
+    <li style='color:green'>Call by reference & call by value</li>
+    <li style='color:green'>var & let keywords</li>
 </ol>
+
