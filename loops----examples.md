@@ -49,7 +49,7 @@ do
 ```
 
 #### Printing array elements using for loop
-```
+```javascript
 var arr:number[] = [34, 67, 89, -56, 98.45, 0, 65]
 for(var i=0; i<arr.length; i++){
 	console.log(arr[i])
