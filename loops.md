@@ -1,4 +1,4 @@
-#### Printing numbers from 1 to 10 using for loop
+### Printing numbers from 1 to 10 using for loop
 ```javascript
 for(var i:number=1; i<=10; i++){
    console.log(i)
@@ -16,7 +16,7 @@ for(var i:number=1; i<=10; i++){
 10
 */
 ```
-#### Printing numbers from 1 to 10 using while loop
+### Printing numbers from 1 to 10 using while loop
 ```typescript
 var i:number = 1
 
@@ -38,7 +38,7 @@ while(i<=10)
 10
 */
 ```
-#### Printing numbers from 1 to 10 using do-while loop
+### Printing numbers from 1 to 10 using do-while loop
 ```typescript
 var i:number = 1
 do
@@ -48,7 +48,7 @@ do
 }while(i<=10);
 ```
 
-#### Printing array elements using for loop
+### Printing array elements using for loop
 ```javascript
 var arr:number[] = [34, 67, 89, -56, 98.45, 0, 65]
 for(var i=0; i<arr.length; i++){
@@ -65,7 +65,7 @@ for(var i=0; i<arr.length; i++){
 */
 ```
 
-#### Printing array elements using for/in loop
+### Printing array elements using for/in loop
 ```typescript
 var arr:number[] = [34, 67, 89, -56, 98.45, 0, 65]
 for(var index in arr){
