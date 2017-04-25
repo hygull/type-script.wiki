@@ -9,6 +9,7 @@ break keyword is used to take the control out of the loop or switch case constru
         "coded_by" : "Rishikesh Agrawani",
     }
 */
+
 //Without break keyword
 for (var i = 1; i <= 10; i++) {
     var s = "";
@@ -17,7 +18,9 @@ for (var i = 1; i <= 10; i++) {
     }
     console.log(s);
 }
+
 console.log("\n"); //Newline
+
 //With break keyword 
 //Suppose our intension is to print only first 5 multiples of numbers in range [1-10]
 for (var i = 1; i <= 10; i++) {
