@@ -47,18 +47,18 @@ function show(m:number[][]) {
 function main() {
 	console.log("MATRIX1:-\n")
 	let matrix1:number[][] = [
-								[1,1,1], 
-								[1,1,1], 
-								[1,1,1],
-							 ] 
+					[1,1,1], 
+					[1,1,1], 
+					[1,1,1],
+				] 
 	show(matrix1)
 
 	console.log("\nMATRIX2:-\n")
 	let matrix2:number[][] = [
-								[1,1,1], 
-								[1,1,1], 
-								[1,1,1],
-							 ] 
+					[1,1,1], 
+					[1,1,1], 
+					[1,1,1],
+				] 
 
 	show(matrix2)
 
